@@ -8,7 +8,7 @@ Founder, operator and analyst in Houston, working where capital, sustainability 
 
 **Background**
 
-- Management consultant at **Protiviti** for about three and a half years: ESG reporting, greenhouse gas accounting and post-merger integration for Fortune 100 clients.
+- Management consultant for about three and a half years: financial process improvement, ESG / GHG Accounting / sustainability, implementation.
 - B.S. in Finance, **Texas A&M**.
 - GRI Certified Sustainability Professional · CIDESCO Skin Care Diploma · Texas esthetician license.
 
